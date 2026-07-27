@@ -28,7 +28,7 @@ if __name__ == '__main__':
     # 1. 准备测试用例
     test_strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
 
-    # 2. 实例化对象
+    # 2. 实例化对象w
     solution = Solution()
 
     # 3. 调用方法并接收结果
