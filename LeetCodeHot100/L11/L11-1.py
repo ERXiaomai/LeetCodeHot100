@@ -16,9 +16,7 @@ class Solution:
                 # 计算面积并更新最大值
                 current_area = current_width * current_height
                 max_area = max(max_area, current_area)
-
         return max_area
-
     # ---------------------------------------------------------
     # 方法二：最优解法 (双指针, O(n)) - 你的满分答案
     # ---------------------------------------------------------
@@ -51,7 +49,7 @@ class Solution:
 if __name__ == '__main__':
     solution = Solution()
 
-    # 题目给定的测试用例
+    # 题目给定的测试用例1
     test1 = [1, 8, 6, 2, 5, 4, 8, 3, 7]
     test2 = [1, 1]
 
